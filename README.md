@@ -19,7 +19,7 @@ problema.
 | **[Pipeline ETL en AWS Glue](https://github.com/Natanael-28/park-glue-workshop)** | Flujo Bronze-Silver-Gold sobre un data lake en S3, orquestado con Step Functions y consultado desde Athena con un modelo estrella | PySpark · AWS Glue · Athena |
 | **[Computación paralela](https://github.com/Natanael-28/computacion-paralela-distribuida)** | Laboratorios de paralelismo: MPI híbrido con OpenMP y kernels en CUDA, con mediciones de speedup | C · MPI · OpenMP · CUDA |
 | **[Base de datos de un zoológico](https://github.com/Natanael-28/BD-GB-ZOO)** | Diseño relacional completo: modelo entidad-relación, normalización hasta 3FN, DDL, consultas y diccionario de datos | PostgreSQL · SQL |
-| **[IMC remoto sobre TCP](https://github.com/Natanael-28/Trabajo-TCP.-IMC-remoto)** | Cliente-servidor que calcula el índice de masa corporal por sockets, con la conversación capturada en Wireshark | Python · Sockets |
+| **[IMC remoto sobre TCP](https://github.com/Natanael-28/imc-remoto-tcp)** | Cliente-servidor que calcula el índice de masa corporal por sockets, con la conversación capturada en Wireshark | Python · Sockets |
 
 También participé en el desarrollo de un sistema de gestión académica en equipo,
 con 21 contribuidores y flujo de ramas sobre Django. Me encargué del módulo de
