@@ -1,4 +1,4 @@
-## Josué Natanael Reyes Camargo
+# Josué Natanael Reyes Camargo
 
 Estudiante de último semestre de Ingeniería de Sistemas en la Universidad de
 Pamplona, Colombia. Busco mi primera experiencia profesional como desarrollador.
