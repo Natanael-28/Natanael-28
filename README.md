@@ -1,14 +1,11 @@
 # Josué Natanael Reyes Camargo
 
-Estudiante de último semestre de Ingeniería de Sistemas en la Universidad de
-Pamplona, Colombia. Busco mi primera experiencia profesional como desarrollador.
+Desarrollo backend y trabajo con datos. Lo que más me interesa de esto: diseñar
+la base de datos antes de escribir el primer endpoint, entender por qué una
+consulta tarda, y dejar un proyecto con pruebas que digan si algo se rompió.
 
-Lo que más me ha enganchado hasta ahora es el backend y el trabajo con datos:
-diseñar la base de datos antes de escribir el primer endpoint, entender por qué
-una consulta tarda, y dejar un proyecto con pruebas que digan si algo se rompió.
-Vengo de un plan de estudios que pasa por los cuatro paradigmas de programación
-en un semestre, así que estoy cómodo cambiando de lenguaje según lo que pida el
-problema.
+Me muevo en los cuatro paradigmas de programación —imperativo, orientado a
+objetos, funcional y lógico— y cambio de lenguaje según lo que pida el problema.
 
 ### Proyectos
 
@@ -26,7 +23,7 @@ con 21 contribuidores y flujo de ramas sobre Django. Me encargué del módulo de
 usuarios: altas, edición y baja con auditoría, permisos y menús por rol, registro
 de estudiantes uno a uno y por carga masiva desde CSV, y envío de credenciales
 por correo. El repositorio es privado, así que no puedo enlazarlo, pero puedo
-mostrar y explicar mi parte en una entrevista.
+explicar mi parte en detalle.
 
 ### Herramientas
 
